@@ -161,6 +161,19 @@ FuelGuard demonstrates how Oracle SQL and PL/SQL can be used to manage fuel inve
 
 The project provides a database foundation for improving fuel inventory monitoring and stock reconciliation.
 
+## 12. Project Screenshots
+
+The screenshots below demonstrate the implementation and testing of FuelGuard.
+
+All screenshots are available in the [screenshots folder](screenshots/), including:
+
+- Database setup and validation
+- Stock movement operations
+- Low-stock and critical alerts
+- Physical stock inspections
+- Fuel stock reconciliation
+- Reporting views and executive summary
+
 ⸻
 
 Developed by: SHYAKA Billy
